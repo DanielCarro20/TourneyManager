@@ -52,6 +52,9 @@ public class VentanaPrincipal extends javax.swing.JFrame {
                     itemExportar.addActionListener(e -> exportarCsv());
                     itemTemaOscuro.setSelected(Tema.isOscuro());
                     itemTemaOscuro.addActionListener(e -> Tema.cambiar(itemTemaOscuro.isSelected()));
+                            itemAcercaDe.addActionListener(e -> javax.swing.JOptionPane.showMessageDialog(this,
+                "TourneyManager 1.0\nTrabajo Nº2 - Desarrollo de Interfaces (2º DAM)\nAutores: Daniel Carazo y WiizMark",
+                "Acerca de", javax.swing.JOptionPane.INFORMATION_MESSAGE));
     }
        
            private PanelDatos panelActivo() {
