@@ -55,6 +55,14 @@ public class VentanaPrincipal extends javax.swing.JFrame {
                             itemAcercaDe.addActionListener(e -> javax.swing.JOptionPane.showMessageDialog(this,
                 "TourneyManager 1.0\nTrabajo Nº2 - Desarrollo de Interfaces (2º DAM)\nAutores: Daniel Carazo y WiizMark",
                 "Acerca de", javax.swing.JOptionPane.INFORMATION_MESSAGE));
+                         javax.swing.JLabel lblHora = new javax.swing.JLabel();
+        jPanel1.add(lblHora);
+        new Reloj(lblHora).iniciar();
+                javax.swing.JMenuItem itemClasificacion = new javax.swing.JMenuItem("Clasificación...");
+        jMenu3.add(itemClasificacion);
+        itemClasificacion.addActionListener(e -> new ClasificacionDialog(this).setVisible(true));
+                            
+                            
     }
        
            private PanelDatos panelActivo() {
