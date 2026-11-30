@@ -11,3 +11,15 @@ Aplicación de escritorio en Java Swing con base de datos SQLite para gestionar 
 
 - Con el instalador: Windows 10 u 11 de 64 bits. No hace falta tener Java instalado.
 - Con el JAR (TourneyManager-1.0.jar): Windows, Linux o macOS con Java 21 o superior.
+
+## Uso rápido
+
+- La ventana principal tiene tres pestañas: Equipos, Torneos e Inscripciones.
+- Nuevo (Ctrl+N), Editar (Ctrl+E) y Eliminar (Supr) están en el menú Edición y actúan sobre la pestaña activa.
+- Edición → Catálogos permite gestionar los juegos y los roles.
+- Archivo → Exportar CSV guarda en un archivo la tabla de la pestaña activa.
+- Ver → Tema oscuro cambia entre tema claro y oscuro.
+- Ver → Clasificación muestra la clasificación de cada torneo y el ranking de la temporada.
+- La barra inferior muestra el número de equipos, jugadores y torneos, y la hora.
+- Ayuda → Acerca de muestra la versión y los autores.
+- Archivo → Salir (Ctrl+Q) cierra la aplicación.
