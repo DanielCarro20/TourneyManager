@@ -50,6 +50,8 @@ public class VentanaPrincipal extends javax.swing.JFrame {
             if (p != null) p.eliminar();
         });
                     itemExportar.addActionListener(e -> exportarCsv());
+                    itemTemaOscuro.setSelected(Tema.isOscuro());
+                    itemTemaOscuro.addActionListener(e -> Tema.cambiar(itemTemaOscuro.isSelected()));
     }
        
            private PanelDatos panelActivo() {

@@ -7,7 +7,7 @@ public class Main {
 
     public static void main(String[] args) {
         DatabaseManager.inicializar();
-        com.formdev.flatlaf.FlatLightLaf.setup();
+        es.izquierdofp.tourneymanager.vista.Tema.iniciar();
         java.awt.EventQueue.invokeLater(() -> new VentanaPrincipal().setVisible(true));
     }
 }
