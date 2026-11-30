@@ -19,7 +19,14 @@ public class VentanaPrincipal extends javax.swing.JFrame {
      * Creates new form VentanaPrincipal
      */
         private PanelEquipos panelEquipos;
-
+        private PanelTorneos panelTorneos;
+        private PanelInscripciones panelInscripciones;
+    
+        
+        
+        
+        
+    
           public VentanaPrincipal() {
         initComponents();
         setSize(1000, 650);
@@ -27,6 +34,12 @@ public class VentanaPrincipal extends javax.swing.JFrame {
         panelEquipos = new PanelEquipos();
         pestanas.addTab("Equipos", panelEquipos);
         panelEquipos.setAlCambiar(this::actualizarEstado);
+                panelTorneos = new PanelTorneos();
+        pestanas.addTab("Torneos", panelTorneos);
+        panelTorneos.setAlCambiar(this::actualizarEstado);
+        panelInscripciones = new PanelInscripciones();
+        pestanas.addTab("Inscripciones", panelInscripciones);
+        panelInscripciones.setAlCambiar(this::actualizarEstado);
         actualizarEstado();
         itemEditar.addActionListener(e -> {
             PanelDatos p = panelActivo();
