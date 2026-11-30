@@ -23,3 +23,25 @@ Aplicación de escritorio en Java Swing con base de datos SQLite para gestionar 
 - La barra inferior muestra el número de equipos, jugadores y torneos, y la hora.
 - Ayuda → Acerca de muestra la versión y los autores.
 - Archivo → Salir (Ctrl+Q) cierra la aplicación.
+
+## Capturas de la aplicación
+
+Ventana principal en tema claro:
+
+![Ventana principal en tema claro](capturas/principal_claro.png)
+
+Ventana principal en tema oscuro:
+
+![Ventana principal en tema oscuro](capturas/principal_oscuro.png)
+
+Diálogo de nuevo equipo:
+
+![Diálogo de equipo](capturas/dialogo_equipo.png)
+
+Catálogos de juegos y roles:
+
+![Catálogos](capturas/catalogos.png)
+
+Clasificación de torneos y ranking de la temporada:
+
+![Clasificación](capturas/clasificacion.png)
