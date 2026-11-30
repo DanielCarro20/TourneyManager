@@ -45,3 +45,15 @@ Catálogos de juegos y roles:
 Clasificación de torneos y ranking de la temporada:
 
 ![Clasificación](capturas/clasificacion.png)
+
+## Instalación con el JAR
+
+1. Comprueba que tienes Java 21 o superior escribiendo `java -version` en una terminal.
+2. Descarga `TourneyManager-1.0.jar` desde la Release v1.0 del repositorio y guárdalo en una carpeta.
+3. Abre una terminal en esa carpeta y ejecuta:
+
+       java -jar TourneyManager-1.0.jar
+
+4. Se abre la aplicación. El JAR incluye las librerías, no necesita ningún otro archivo.
+
+![Aplicación ejecutada desde el JAR](capturas/instalacion_jar.png)
