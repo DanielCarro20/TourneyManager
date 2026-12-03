@@ -79,6 +79,7 @@ El instalador es `TourneyManager-1.0.0-setup.exe` (unos 30 MB) y se descarga de 
 4. Carpeta del menú Inicio: `TourneyManager`. Pulsa **Siguiente**.
 
    ![Carpeta del menú Inicio](capturas/asistente_3.png)
+   ![Carpeta de TourneyManager en el menú Inicio](capturas/menu_inicio_carpeta.png)
 
 5. Tareas adicionales: puedes marcar **Crear un icono en el escritorio**. Pulsa **Siguiente**.
 
